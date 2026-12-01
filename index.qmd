@@ -1,0 +1,16 @@
+---
+title: "Stibu's Observations Page"
+image: profile.jpg
+about: # https://quarto.org/docs/websites/website-about.html
+  template: jolla
+  links:
+    - icon: github
+      text: Github
+      href: https://github.com/stibu81
+    - icon: inaturalist
+      text: iNaturalist
+      href: https://www.inaturalist.org/observations?place_id=any&user_id=stibu&verifiable=any
+---
+
+This is a website were I publish some of my favourite nature observations.
+You can find all my observations on [iNaturalist](https://www.inaturalist.org/observations?place_id=any&user_id=stibu&verifiable=any).
