@@ -1,5 +1,8 @@
 project:
   type: website
+  render:
+    - "*.qmd"
+    - "observations/"
 
 website:
   title: "Home"
@@ -9,6 +12,8 @@ website:
     right:
       - text: Home
         href: index.qmd
+      - text: Observations
+        href: observations/index.qmd
       
 format:
   html:

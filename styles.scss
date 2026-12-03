@@ -34,3 +34,25 @@ $font-size-root: 17px;
 .about-link .bi-inaturalist::before {
   content: "";
 }
+
+.page-links {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.page-links .about-link {
+  padding: 0.25em 0.5em;
+  border: solid 1px;
+  border-radius: 4px;
+  color: hsl(204, 4.35%, 42.55%);
+  text-decoration: none;
+}
+
+.page-links .about-link i.bi {
+  margin-right: 0.15em;
+}
+
+.page-links .about-link:hover {
+  color: #2761e3;
+}

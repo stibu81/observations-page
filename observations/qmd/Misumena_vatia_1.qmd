@@ -1,0 +1,20 @@
+---
+title: "Veränderliche Krabbenspinne"
+subtitle: "Misumena vatia"
+date: "2026-07-07"
+image: ../img/Misumena_vatia_1a.jpg
+lightbox: true
+categories:
+  - Spiders
+---
+
+![Misumena vatia](../img/Misumena_vatia_1a.jpg)
+
+
+<div class="page-links">
+  <a class="about-link"
+     href="https://www.inaturalist.org/observations/379115012">
+    <i class="bi bi-inaturalist" aria-hidden="true"></i>
+    <span>iNaturalist</span>
+  </a>
+</div>
