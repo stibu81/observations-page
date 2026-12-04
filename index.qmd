@@ -6,11 +6,11 @@ about: # https://quarto.org/docs/websites/website-about.html
   links:
     - icon: github
       text: Github
-      href: https://github.com/stibu81
+      href: https://github.com/stibu81/observations-page
     - icon: inaturalist
       text: iNaturalist
       href: https://www.inaturalist.org/observations?place_id=any&user_id=stibu&verifiable=any
 ---
 
-This is a website were I publish some of my favourite nature observations.
+This is a website where I publish some of my favourite nature observations.
 You can find all my observations on [iNaturalist](https://www.inaturalist.org/observations?place_id=any&user_id=stibu&verifiable=any).
