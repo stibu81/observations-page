@@ -1,0 +1,21 @@
+---
+title: "Rindenspringspinne"
+subtitle: "Marpissa muscosa"
+description: "Marpissa muscosa"
+date: "2026-09-20"
+image: ../img/Marpissa_muscosa_1a.jpg
+lightbox: true
+categories:
+  - Spider
+---
+
+![Marpissa muscosa](../img/Marpissa_muscosa_1a.jpg)
+
+
+<div class="page-links">
+  <a class="about-link"
+     href="https://www.inaturalist.org/observations/401930739">
+    <i class="bi bi-inaturalist" aria-hidden="true"></i>
+    <span>iNaturalist</span>
+  </a>
+</div>
