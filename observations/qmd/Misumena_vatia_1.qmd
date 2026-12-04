@@ -1,11 +1,12 @@
 ---
 title: "Veränderliche Krabbenspinne"
 subtitle: "Misumena vatia"
+description: "Misumena vatia"
 date: "2026-07-07"
 image: ../img/Misumena_vatia_1a.jpg
 lightbox: true
 categories:
-  - Spiders
+  - Spider
 ---
 
 ![Misumena vatia](../img/Misumena_vatia_1a.jpg)

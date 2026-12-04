@@ -1,11 +1,12 @@
 ---
 title: "Totenkopfschwebfliege"
 subtitle: "Myathropa florea"
+description: "Myathropa florea"
 date: "2026-06-29"
 image: ../img/Myathropa_florea_1a.jpg
 lightbox: true
 categories:
-  - Insects
+  - Insect
 ---
 
 ![Myathropa florea](../img/Myathropa_florea_1a.jpg)
