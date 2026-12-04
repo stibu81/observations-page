@@ -1,17 +1,24 @@
 [
   {
-    "objectID": "observations/qmd/Myathropa_florea_1.html",
-    "href": "observations/qmd/Myathropa_florea_1.html",
-    "title": "Totenkopfschwebfliege",
+    "objectID": "observations/qmd/Rana_temporaria_1.html",
+    "href": "observations/qmd/Rana_temporaria_1.html",
+    "title": "Grasfrosch",
     "section": "",
-    "text": "Myathropa florea\n\n\n\n\n\nMyathropa florea\n\n\n\n  iNaturalist"
+    "text": "Rana temporaria\n\n\n\n\n\nRana temporaria\n\n\n\n  iNaturalist"
   },
   {
-    "objectID": "observations/index.html",
-    "href": "observations/index.html",
-    "title": "Observations",
+    "objectID": "observations/qmd/Misumena_vatia_1.html",
+    "href": "observations/qmd/Misumena_vatia_1.html",
+    "title": "Veränderliche Krabbenspinne",
     "section": "",
-    "text": "Veränderliche Krabbenspinne\n\n\n\nSpider\n\n\n\nMisumena vatia\n\n\n\n\n\n\nJul 7, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nTotenkopfschwebfliege\n\n\n\nInsect\n\n\n\nMyathropa florea\n\n\n\n\n\n\nJun 29, 2026\n\n\n\n\n\n\nNo matching items"
+    "text": "Misumena vatia\n\n\n\n  iNaturalist"
+  },
+  {
+    "objectID": "observations/qmd/Leptophyes_punctatissima_1.html",
+    "href": "observations/qmd/Leptophyes_punctatissima_1.html",
+    "title": "Punktierte Zartschrecke",
+    "section": "",
+    "text": "Leptophyes punctatissima\n\n\n\n\n\nLeptophyes punctatissima\n\n\n\n  iNaturalist"
   },
   {
     "objectID": "index.html",
@@ -21,10 +28,24 @@
     "text": "This is a website were I publish some of my favourite nature observations. You can find all my observations on iNaturalist."
   },
   {
-    "objectID": "observations/qmd/Misumena_vatia_1.html",
-    "href": "observations/qmd/Misumena_vatia_1.html",
-    "title": "Veränderliche Krabbenspinne",
+    "objectID": "observations/index.html",
+    "href": "observations/index.html",
+    "title": "Observations",
     "section": "",
-    "text": "Misumena vatia\n\n\n\n  iNaturalist"
+    "text": "Punktierte Zartschrecke\n\n\n\nInsect\n\n\n\nLeptophyes punctatissima\n\n\n\n\n\n\nOct 11, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nRindenspringspinne\n\n\n\nSpider\n\n\n\nMarpissa muscosa\n\n\n\n\n\n\nSep 20, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nVeränderliche Krabbenspinne\n\n\n\nSpider\n\n\n\nMisumena vatia\n\n\n\n\n\n\nJul 7, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nGrasfrosch\n\n\n\nAmphibian\n\n\n\nRana temporaria\n\n\n\n\n\n\nJul 4, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nTotenkopfschwebfliege\n\n\n\nInsect\n\n\n\nMyathropa florea\n\n\n\n\n\n\nJun 29, 2026\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "observations/qmd/Marpissa_muscosa_1.html",
+    "href": "observations/qmd/Marpissa_muscosa_1.html",
+    "title": "Rindenspringspinne",
+    "section": "",
+    "text": "Marpissa muscosa\n\n\n\n  iNaturalist"
+  },
+  {
+    "objectID": "observations/qmd/Myathropa_florea_1.html",
+    "href": "observations/qmd/Myathropa_florea_1.html",
+    "title": "Totenkopfschwebfliege",
+    "section": "",
+    "text": "Myathropa florea\n\n\n\n\n\nMyathropa florea\n\n\n\n  iNaturalist"
   }
 ]

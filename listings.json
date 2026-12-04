@@ -2,7 +2,10 @@
   {
     "listing": "/observations/index.html",
     "items": [
+      "/observations/qmd/Leptophyes_punctatissima_1.html",
+      "/observations/qmd/Marpissa_muscosa_1.html",
       "/observations/qmd/Misumena_vatia_1.html",
+      "/observations/qmd/Rana_temporaria_1.html",
       "/observations/qmd/Myathropa_florea_1.html"
     ]
   }
