@@ -9,9 +9,21 @@ categories:
   - Amphibian
 ---
 
+
+::: {.grid}
+::: {.g-col-8}
 ![Rana temporaria](../img/Rana_temporaria_1a.jpg)
 
 ![Rana temporaria](../img/Rana_temporaria_1b.jpg)
+:::
+
+::: {.g-col-4}
+```{r}
+#| echo: false
+#| fig-height: 3.5
+source("functions.R")
+create_map(46.8645315623, 7.3650180548)
+```
 
 <div class="page-links">
   <a class="about-link"
@@ -20,3 +32,5 @@ categories:
     <span>iNaturalist</span>
   </a>
 </div>
+:::
+:::

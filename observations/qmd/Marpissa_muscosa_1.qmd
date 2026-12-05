@@ -9,8 +9,19 @@ categories:
   - Spider
 ---
 
-![Marpissa muscosa](../img/Marpissa_muscosa_1a.jpg)
 
+::: {.grid}
+::: {.g-col-8}
+![Marpissa muscosa](../img/Marpissa_muscosa_1a.jpg)
+:::
+
+::: {.g-col-4}
+```{r}
+#| echo: false
+#| fig-height: 3.5
+source("functions.R")
+create_map(46.9001573583, 7.4024714157)
+```
 
 <div class="page-links">
   <a class="about-link"
@@ -19,3 +30,5 @@ categories:
     <span>iNaturalist</span>
   </a>
 </div>
+:::
+:::

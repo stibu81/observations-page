@@ -9,8 +9,19 @@ categories:
   - Spider
 ---
 
-![Misumena vatia](../img/Misumena_vatia_1a.jpg)
 
+::: {.grid}
+::: {.g-col-8}
+![Misumena vatia](../img/Misumena_vatia_1a.jpg)
+:::
+
+::: {.g-col-4}
+```{r}
+#| echo: false
+#| fig-height: 3.5
+source("functions.R")
+create_map(46.8998554238, 7.4025666341)
+```
 
 <div class="page-links">
   <a class="about-link"
@@ -19,3 +30,5 @@ categories:
     <span>iNaturalist</span>
   </a>
 </div>
+:::
+:::
