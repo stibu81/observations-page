@@ -2,6 +2,7 @@ library(httr2)
 library(stringr)
 library(cli)
 library(jpeg)
+library(clipr)
 
 
 # helper to send a request to iNaturalist.
@@ -15,6 +16,43 @@ req_inat <- function(url) {
   httr2::resp_body_json(resp, simplifyVector = TRUE)
 }
 
+get_base_file_name <- function(obs_data) {
+  str_replace(obs_data$scientific_name, " ", "_") %>% 
+    paste0("_")
+}
+
+get_new_qmd_file_name <- function(obs_data) {
+  base_file_name <- get_base_file_name(obs_data)
+
+  qmd_dir <- file.path("observations", "qmd")
+  qmds <- list.files(qmd_dir, base_file_name)
+  nums <- str_extract(qmds, "_(\\d+)\\.qmd$", group = 1) %>% 
+    as.integer()
+
+  new_num <- max(nums, 0) + 1
+  file.path(
+    qmd_dir, paste0(base_file_name, new_num, ".qmd")
+  )
+}
+
+
+get_image_file_names <- function(qmd_file_name) {
+  img_dir <- file.path("observations", "img")
+  img_pattern <- basename(qmd_file_name) %>% 
+    str_remove("\\.qmd$")
+  images <- list.files(img_dir, img_pattern, full.names = TRUE)
+
+  taxon_name <- str_replace_all(img_pattern, "[_1-9]", " ") %>% 
+    str_squish()
+  if (length(images) == 0) {
+    cli_abort("No images found for {taxon_name}.")
+  }
+  cli_alert_success(
+    "Found {length(images)} image{?s} for {taxon_name}."
+  )
+
+  images
+}
 
 get_observation_data <- function(obs_id) {
   api_url <- str_glue(
@@ -32,43 +70,43 @@ get_observation_data <- function(obs_id) {
   }
 
   # create a flat list with the relevant fields
-  list(
+  obs_data <- list(
     obs_id = as.character(obs_id),
-    common_name = resp$species_guess,
+    # replace German Eszett by Swiss ss
+    common_name = str_replace(resp$species_guess, "ß", "ss"),
     scientific_name = resp$taxon$name,
     date = resp$observed_on,
     lat = as.character(resp$geojson$coordinates[[1]][2]),
     lon = as.character(resp$geojson$coordinates[[1]][1])
   )
+
+  cli_alert_info(
+    "Observation: {obs_data$common_name} ({obs_data$scientific_name})"
+  )
+
+  # print the name of the first image and copy it to the clipboard
+  image_name <- get_new_qmd_file_name(obs_data) %>%
+    basename() %>% 
+    str_replace("\\.qmd", "a.jpg")
+  cli_alert_info("Name the first image {image_name}.")
+  write_clip(image_name)
+
+  obs_data
 }
 
 
 write_new_qmd_file <- function(obs_data, categories) {
-  # get the name of the new qmd file
-  base_file_name <- str_replace(obs_data$scientific_name, " ", "_") %>% 
-    paste0("_")
+  new_qmd_file <- get_new_qmd_file_name(obs_data)
 
-  qmd_dir <- file.path("observations", "qmd")
-  qmds <- list.files(qmd_dir, base_file_name)
-  nums <- str_extract(qmds, "_(\\d+)\\.qmd$", group = 1) %>% 
-    as.integer()
-
-  new_num <- max(nums, 0) + 1
-  new_qmd_file <- file.path(
-    qmd_dir, paste0(base_file_name, new_num, ".qmd")
-  )
-
-  # find image files for this observations
-  img_dir <- file.path("observations", "img")
-  images <- list.files(img_dir, paste0(base_file_name, new_num))
-  img_paths <- paste0("../img/", images)
+  images <- get_image_file_names(new_qmd_file)
+  img_paths <- paste0("../img/", basename(images))
 
   # determine orientation of images. Use a width of 60% for portrait.
   is_portrait <- function(file) {
     dim <- dim(readJPEG(file))
     dim[1] > dim[2]
   }
-  img_is_portrait <- vapply(file.path(img_dir, images), is_portrait, logical(1))
+  img_is_portrait <- vapply(images, is_portrait, logical(1))
   img_opts <- dplyr::if_else(img_is_portrait, "{width=60%}", "")
 
   img_insert <- str_glue(
@@ -93,18 +131,12 @@ write_new_qmd_file <- function(obs_data, categories) {
     str_replace("IMAGE1", img_paths[1]) %>% 
     str_replace("IMAGES", img_insert)
 
-  new_qmd_file <- file.path(
-    qmd_dir, paste0(base_file_name, new_num, ".qmd")
-  )
   writeLines(new_qmd, new_qmd_file)
 
-  new_qmd
+  invisible(new_qmd)
 }
 
 
-obs_data <- get_observation_data(407557763)
-cli_alert(
-  "Observation: {obs_data$common_name} ({obs_data$scientific_name})"
-)
+obs_data <- get_observation_data()
 
-write_new_qmd_file(obs_data, c("Insect"))
+write_new_qmd_file(obs_data, c(""))
