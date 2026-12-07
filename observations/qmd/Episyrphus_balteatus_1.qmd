@@ -1,0 +1,33 @@
+---
+title: "Hainschwebfliege"
+subtitle: "Episyrphus balteatus"
+description: "Episyrphus balteatus"
+date: "2026-09-13"
+image: ../img/Episyrphus_balteatus_1a.jpg
+lightbox: true
+categories:
+  - Insect
+---
+
+::: {.grid}
+::: {.g-col-8}
+![Episyrphus balteatus](../img/Episyrphus_balteatus_1a.jpg){width=60%}
+:::
+
+::: {.g-col-4}
+```{r}
+#| echo: false
+#| fig-height: 3.5
+source("functions.R")
+create_map(46.900021969, 7.4082311243)
+```
+
+<div class="page-links">
+  <a class="about-link"
+     href="https://www.inaturalist.org/observations/400015473">
+    <i class="bi bi-inaturalist" aria-hidden="true"></i>
+    <span>iNaturalist</span>
+  </a>
+</div>  
+:::
+:::

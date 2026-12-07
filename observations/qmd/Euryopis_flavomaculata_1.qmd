@@ -1,0 +1,34 @@
+---
+title: "Euryopis flavomaculata"
+subtitle: "Euryopis flavomaculata"
+description: "Euryopis flavomaculata"
+date: "2026-11-28"
+image: ../img/Euryopis_flavomaculata_1a.jpg
+lightbox: true
+categories:
+  - Spider
+  - Rare
+---
+
+::: {.grid}
+::: {.g-col-8}
+![Euryopis flavomaculata](../img/Euryopis_flavomaculata_1a.jpg)
+:::
+
+::: {.g-col-4}
+```{r}
+#| echo: false
+#| fig-height: 3.5
+source("functions.R")
+create_map(46.8924975929, 7.4158757553)
+```
+
+<div class="page-links">
+  <a class="about-link"
+     href="https://www.inaturalist.org/observations/417511678">
+    <i class="bi bi-inaturalist" aria-hidden="true"></i>
+    <span>iNaturalist</span>
+  </a>
+</div>  
+:::
+:::
