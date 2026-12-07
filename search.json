@@ -1,10 +1,24 @@
 [
   {
+    "objectID": "observations/qmd/Stomorhina_lunata_1.html",
+    "href": "observations/qmd/Stomorhina_lunata_1.html",
+    "title": "Augenstreifen-Schmeissfliege",
+    "section": "",
+    "text": "Stomorhina lunata\n\n\n\n\n\n\n\n\n\n\n\n  iNaturalist"
+  },
+  {
     "objectID": "observations/qmd/Rana_temporaria_1.html",
     "href": "observations/qmd/Rana_temporaria_1.html",
     "title": "Grasfrosch",
     "section": "",
     "text": "Rana temporaria\n\n\n\n\n\nRana temporaria\n\n\n\n\n\n\n\n\n\n\n\n  iNaturalist"
+  },
+  {
+    "objectID": "observations/qmd/Nemobius_sylvestris_1.html",
+    "href": "observations/qmd/Nemobius_sylvestris_1.html",
+    "title": "Waldgrille",
+    "section": "",
+    "text": "Nemobius sylvestris\n\n\n\n\n\nNemobius sylvestris\n\n\n\n\n\n\n\n\n\n\n\n  iNaturalist"
   },
   {
     "objectID": "observations/qmd/Misumena_vatia_1.html",
@@ -14,11 +28,39 @@
     "text": "Misumena vatia\n\n\n\n\n\n\n\n\n\n\n\n  iNaturalist"
   },
   {
+    "objectID": "observations/qmd/Macroglossum_stellatarum_1.html",
+    "href": "observations/qmd/Macroglossum_stellatarum_1.html",
+    "title": "Taubenschwänzchen",
+    "section": "",
+    "text": "Macroglossum stellatarum\n\n\n\n\n\nMacroglossum stellatarum\n\n\n\n\n\n\n\n\n\n\n\n  iNaturalist"
+  },
+  {
     "objectID": "observations/qmd/Leptophyes_punctatissima_1.html",
     "href": "observations/qmd/Leptophyes_punctatissima_1.html",
     "title": "Punktierte Zartschrecke",
     "section": "",
     "text": "Leptophyes punctatissima\n\n\n\n\n\nLeptophyes punctatissima\n\n\n\n\n\n\n\n\n\n\n\n  iNaturalist"
+  },
+  {
+    "objectID": "observations/qmd/Euryopis_flavomaculata_1.html",
+    "href": "observations/qmd/Euryopis_flavomaculata_1.html",
+    "title": "Euryopis flavomaculata",
+    "section": "",
+    "text": "Euryopis flavomaculata\n\n\n\n\n\n\n\n\n\n\n\n  iNaturalist"
+  },
+  {
+    "objectID": "observations/qmd/Diaea_dorsata_1.html",
+    "href": "observations/qmd/Diaea_dorsata_1.html",
+    "title": "Grüne Krabbenspinne",
+    "section": "",
+    "text": "Diaea dorsata\n\n\n\n\n\nDiaea dorsata\n\n\n\n\n\n\n\n\n\n\n\n  iNaturalist"
+  },
+  {
+    "objectID": "observations/qmd/Aglais_io_1.html",
+    "href": "observations/qmd/Aglais_io_1.html",
+    "title": "Tagpfauenauge",
+    "section": "",
+    "text": "Aglais io\n\n\n\n\n\nAglais io\n\n\n\n\n\n\n\n\n\n\n\n  iNaturalist"
   },
   {
     "objectID": "index.html",
@@ -32,7 +74,35 @@
     "href": "observations/index.html",
     "title": "Observations",
     "section": "",
-    "text": "Punktierte Zartschrecke\n\n\n\nInsect\n\n\n\nLeptophyes punctatissima\n\n\n\n\n\n\nOct 11, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nRindenspringspinne\n\n\n\nSpider\n\n\n\nMarpissa muscosa\n\n\n\n\n\n\nSep 20, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nVeränderliche Krabbenspinne\n\n\n\nSpider\n\n\n\nMisumena vatia\n\n\n\n\n\n\nJul 7, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nGrasfrosch\n\n\n\nAmphibian\n\n\n\nRana temporaria\n\n\n\n\n\n\nJul 4, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nTotenkopfschwebfliege\n\n\n\nInsect\n\n\n\nMyathropa florea\n\n\n\n\n\n\nJun 29, 2026\n\n\n\n\n\n\nNo matching items"
+    "text": "Euryopis flavomaculata\n\n\n\nSpider\n\nRare\n\n\n\nEuryopis flavomaculata\n\n\n\n\n\n\nNov 28, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nWaldgrille\n\n\n\nInsect\n\n\n\nNemobius sylvestris\n\n\n\n\n\n\nNov 21, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nKellerassel\n\n\n\nCrustacean\n\n\n\nPorcellio scaber\n\n\n\n\n\n\nNov 16, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nGoldfliegen\n\n\n\nInsect\n\n\n\nLucilia\n\n\n\n\n\n\nOct 18, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nGrüne Krabbenspinne\n\n\n\nSpider\n\n\n\nDiaea dorsata\n\n\n\n\n\n\nOct 16, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nPunktierte Zartschrecke\n\n\n\nInsect\n\n\n\nLeptophyes punctatissima\n\n\n\n\n\n\nOct 11, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nWestliche Honigbiene\n\n\n\nInsect\n\n\n\nApis mellifera\n\n\n\n\n\n\nOct 5, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nTaubenschwänzchen\n\n\n\nInsect\n\n\n\nMacroglossum stellatarum\n\n\n\n\n\n\nOct 5, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nAugenstreifen-Schmeissfliege\n\n\n\nInsect\n\n\n\nStomorhina lunata\n\n\n\n\n\n\nOct 4, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nRindenspringspinne\n\n\n\nSpider\n\n\n\nMarpissa muscosa\n\n\n\n\n\n\nSep 20, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nHainschwebfliege\n\n\n\nInsect\n\n\n\nEpisyrphus balteatus\n\n\n\n\n\n\nSep 13, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nRauchschwalbe\n\n\n\nBird\n\n\n\nHirundo rustica\n\n\n\n\n\n\nAug 23, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nBüffelzikade\n\n\n\nInsect\n\n\n\nStictocephala bisonia\n\n\n\n\n\n\nAug 7, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nTagpfauenauge\n\n\n\nInsect\n\n\n\nAglais io\n\n\n\n\n\n\nJul 11, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nVeränderliche Krabbenspinne\n\n\n\nSpider\n\n\n\nMisumena vatia\n\n\n\n\n\n\nJul 7, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nGrasfrosch\n\n\n\nAmphibian\n\n\n\nRana temporaria\n\n\n\n\n\n\nJul 4, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nTotenkopfschwebfliege\n\n\n\nInsect\n\n\n\nMyathropa florea\n\n\n\n\n\n\nJun 29, 2026\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "observations/qmd/Apis_mellifera_1.html",
+    "href": "observations/qmd/Apis_mellifera_1.html",
+    "title": "Westliche Honigbiene",
+    "section": "",
+    "text": "Apis mellifera\n\n\n\n\n\nApis mellifera\n\n\n\n\n\n\n\n\n\n\n\n  iNaturalist"
+  },
+  {
+    "objectID": "observations/qmd/Episyrphus_balteatus_1.html",
+    "href": "observations/qmd/Episyrphus_balteatus_1.html",
+    "title": "Hainschwebfliege",
+    "section": "",
+    "text": "Episyrphus balteatus\n\n\n\n\n\n\n\n\n\n\n\n  iNaturalist"
+  },
+  {
+    "objectID": "observations/qmd/Hirundo_rustica_1.html",
+    "href": "observations/qmd/Hirundo_rustica_1.html",
+    "title": "Rauchschwalbe",
+    "section": "",
+    "text": "Hirundo rustica\n\n\n\n\n\nHirundo rustica\n\n\n\n\n\n\n\n\n\n\n\n  iNaturalist"
+  },
+  {
+    "objectID": "observations/qmd/Lucilia_1.html",
+    "href": "observations/qmd/Lucilia_1.html",
+    "title": "Goldfliegen",
+    "section": "",
+    "text": "Lucilia\n\n\n\n\n\n\n\n\n\n\n\n  iNaturalist"
   },
   {
     "objectID": "observations/qmd/Marpissa_muscosa_1.html",
@@ -47,5 +117,19 @@
     "title": "Totenkopfschwebfliege",
     "section": "",
     "text": "Myathropa florea\n\n\n\n\n\nMyathropa florea\n\n\n\n\n\n\n\n\n\n\n\n  iNaturalist"
+  },
+  {
+    "objectID": "observations/qmd/Porcellio_scaber_1.html",
+    "href": "observations/qmd/Porcellio_scaber_1.html",
+    "title": "Kellerassel",
+    "section": "",
+    "text": "Porcellio scaber\n\n\n\n\n\n\n\n\n\n\n\n  iNaturalist"
+  },
+  {
+    "objectID": "observations/qmd/Stictocephala_bisonia_1.html",
+    "href": "observations/qmd/Stictocephala_bisonia_1.html",
+    "title": "Büffelzikade",
+    "section": "",
+    "text": "Stictocephala bisonia\n\n\n\n\n\n\n\n\n\n\n\n  iNaturalist"
   }
 ]
