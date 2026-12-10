@@ -3,22 +3,33 @@
     "listing": "/observations/index.html",
     "items": [
       "/observations/qmd/Euryopis_flavomaculata_1.html",
+      "/observations/qmd/Nuctenea_umbratica_1.html",
       "/observations/qmd/Nemobius_sylvestris_1.html",
+      "/observations/qmd/Pisaura_mirabilis_1.html",
       "/observations/qmd/Porcellio_scaber_1.html",
+      "/observations/qmd/Tetrix_1.html",
+      "/observations/qmd/Holcogaster_fibulata_1.html",
+      "/observations/qmd/Leptoglossus_occidentalis_1.html",
       "/observations/qmd/Lucilia_1.html",
       "/observations/qmd/Diaea_dorsata_1.html",
       "/observations/qmd/Leptophyes_punctatissima_1.html",
       "/observations/qmd/Apis_mellifera_1.html",
       "/observations/qmd/Macroglossum_stellatarum_1.html",
       "/observations/qmd/Stomorhina_lunata_1.html",
+      "/observations/qmd/Isodontia_mexicana_1.html",
       "/observations/qmd/Marpissa_muscosa_1.html",
       "/observations/qmd/Episyrphus_balteatus_1.html",
       "/observations/qmd/Hirundo_rustica_1.html",
       "/observations/qmd/Stictocephala_bisonia_1.html",
+      "/observations/qmd/Aglais_urticae_1.html",
+      "/observations/qmd/Coccinella_septempunctata_1.html",
       "/observations/qmd/Aglais_io_1.html",
       "/observations/qmd/Misumena_vatia_1.html",
+      "/observations/qmd/Anthonomus_rectirostris_1.html",
+      "/observations/qmd/Graphosoma_italicum_1.html",
       "/observations/qmd/Rana_temporaria_1.html",
-      "/observations/qmd/Myathropa_florea_1.html"
+      "/observations/qmd/Myathropa_florea_1.html",
+      "/observations/qmd/Atypus_1.html"
     ]
   }
 ]
