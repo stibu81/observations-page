@@ -74,7 +74,11 @@ get_observation_data <- function(obs_id) {
     obs_id = as.character(obs_id),
     # replace German Eszett by Swiss ss
     common_name = str_replace(resp$species_guess, "ß", "ss"),
-    scientific_name = resp$taxon$name,
+    # keep at most two words. This shortens subspecies to species
+    scientific_name = resp$taxon$name %>% 
+      str_split_1(" ") %>% 
+      head(n = 2) %>% 
+      paste(collapse = " "),
     date = resp$observed_on,
     lat = as.character(resp$geojson$coordinates[[1]][2]),
     lon = as.character(resp$geojson$coordinates[[1]][1])
