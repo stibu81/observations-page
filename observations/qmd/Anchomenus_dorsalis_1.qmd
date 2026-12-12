@@ -1,0 +1,33 @@
+---
+title: "Buntfarbener Putzläufer"
+subtitle: "Anchomenus dorsalis"
+description: "Anchomenus dorsalis"
+date: "2026-11-21"
+image: ../img/Anchomenus_dorsalis_1a.jpg
+lightbox: true
+categories:
+  - Insect
+---
+
+::: {.grid}
+::: {.g-col-8}
+![Anchomenus dorsalis](../img/Anchomenus_dorsalis_1a.jpg)
+:::
+
+::: {.g-col-4}
+```{r}
+#| echo: false
+#| fig-height: 3.5
+source("functions.R")
+create_map(46.9017671124, 7.3856791109)
+```
+
+<div class="page-links">
+  <a class="about-link"
+     href="https://www.inaturalist.org/observations/416280571">
+    <i class="bi bi-inaturalist" aria-hidden="true"></i>
+    <span>iNaturalist</span>
+  </a>
+</div>  
+:::
+:::

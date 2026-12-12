@@ -1,0 +1,33 @@
+---
+title: "Mistbiene"
+subtitle: "Eristalis tenax"
+description: "Eristalis tenax"
+date: "2026-10-12"
+image: ../img/Eristalis_tenax_1a.jpg
+lightbox: true
+categories:
+  - Insect
+---
+
+::: {.grid}
+::: {.g-col-8}
+![Eristalis tenax](../img/Eristalis_tenax_1a.jpg)
+:::
+
+::: {.g-col-4}
+```{r}
+#| echo: false
+#| fig-height: 3.5
+source("functions.R")
+create_map(46.8990774421, 7.4039878696)
+```
+
+<div class="page-links">
+  <a class="about-link"
+     href="https://www.inaturalist.org/observations/407903452">
+    <i class="bi bi-inaturalist" aria-hidden="true"></i>
+    <span>iNaturalist</span>
+  </a>
+</div>  
+:::
+:::

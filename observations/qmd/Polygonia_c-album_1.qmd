@@ -1,0 +1,33 @@
+---
+title: "C-Falter"
+subtitle: "Polygonia c-album"
+description: "Polygonia c-album"
+date: "2026-07-11"
+image: ../img/Polygonia_c-album_1a.jpg
+lightbox: true
+categories:
+  - Insect
+---
+
+::: {.grid}
+::: {.g-col-8}
+![Polygonia c-album](../img/Polygonia_c-album_1a.jpg)
+:::
+
+::: {.g-col-4}
+```{r}
+#| echo: false
+#| fig-height: 3.5
+source("functions.R")
+create_map(55.740008485, 13.2772568241)
+```
+
+<div class="page-links">
+  <a class="about-link"
+     href="https://www.inaturalist.org/observations/380284957">
+    <i class="bi bi-inaturalist" aria-hidden="true"></i>
+    <span>iNaturalist</span>
+  </a>
+</div>  
+:::
+:::

@@ -1,0 +1,35 @@
+---
+title: "Schnurfüsser"
+subtitle: "Julidae"
+description: "Julidae"
+date: "2026-12-04"
+image: ../img/Julidae_1a.jpg
+lightbox: true
+categories:
+  - Millipede
+---
+
+::: {.grid}
+::: {.g-col-8}
+![Julidae](../img/Julidae_1a.jpg)
+
+![Julidae](../img/Julidae_1b.jpg)
+:::
+
+::: {.g-col-4}
+```{r}
+#| echo: false
+#| fig-height: 3.5
+source("functions.R")
+create_map(46.9003000778, 7.4104369059)
+```
+
+<div class="page-links">
+  <a class="about-link"
+     href="https://www.inaturalist.org/observations/418575685">
+    <i class="bi bi-inaturalist" aria-hidden="true"></i>
+    <span>iNaturalist</span>
+  </a>
+</div>  
+:::
+:::

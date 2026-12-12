@@ -1,0 +1,33 @@
+---
+title: "Gemeiner Bienenkäfer"
+subtitle: "Trichodes apiarius"
+description: "Trichodes apiarius"
+date: "2026-06-28"
+image: ../img/Trichodes_apiarius_1a.jpg
+lightbox: true
+categories:
+  - Insect
+---
+
+::: {.grid}
+::: {.g-col-8}
+![Trichodes apiarius](../img/Trichodes_apiarius_1a.jpg)
+:::
+
+::: {.g-col-4}
+```{r}
+#| echo: false
+#| fig-height: 3.5
+source("functions.R")
+create_map(46.9002210438, 7.402655147)
+```
+
+<div class="page-links">
+  <a class="about-link"
+     href="https://www.inaturalist.org/observations/376256566">
+    <i class="bi bi-inaturalist" aria-hidden="true"></i>
+    <span>iNaturalist</span>
+  </a>
+</div>  
+:::
+:::

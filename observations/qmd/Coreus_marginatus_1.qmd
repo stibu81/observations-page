@@ -1,0 +1,35 @@
+---
+title: "Lederwanze"
+subtitle: "Coreus marginatus"
+description: "Coreus marginatus"
+date: "2026-07-26"
+image: ../img/Coreus_marginatus_1a.jpg
+lightbox: true
+categories:
+  - Insect
+---
+
+::: {.grid}
+::: {.g-col-8}
+![Coreus marginatus](../img/Coreus_marginatus_1a.jpg)
+
+![Coreus marginatus](../img/Coreus_marginatus_1b.jpg){width=60%}
+:::
+
+::: {.g-col-4}
+```{r}
+#| echo: false
+#| fig-height: 3.5
+source("functions.R")
+create_map(56.06353152, 13.8312456384)
+```
+
+<div class="page-links">
+  <a class="about-link"
+     href="https://www.inaturalist.org/observations/385421207">
+    <i class="bi bi-inaturalist" aria-hidden="true"></i>
+    <span>iNaturalist</span>
+  </a>
+</div>  
+:::
+:::
