@@ -1,0 +1,35 @@
+---
+title: "Ohrenqualle"
+subtitle: "Aurelia aurita"
+description: "Aurelia aurita"
+date: "2026-07-21"
+image: ../img/Aurelia_aurita_1a.jpg
+lightbox: true
+categories:
+  - Cnidarian
+---
+
+::: {.grid}
+::: {.g-col-8}
+![Aurelia aurita](../img/Aurelia_aurita_1a.jpg)
+
+![Aurelia aurita](../img/Aurelia_aurita_1b.jpg)
+:::
+
+::: {.g-col-4}
+```{r}
+#| echo: false
+#| fig-height: 3.5
+source("functions.R")
+create_map(57.7109608914, 16.7074340209)
+```
+
+<div class="page-links">
+  <a class="about-link"
+     href="https://www.inaturalist.org/observations/383578076">
+    <i class="bi bi-inaturalist" aria-hidden="true"></i>
+    <span>iNaturalist</span>
+  </a>
+</div>  
+:::
+:::

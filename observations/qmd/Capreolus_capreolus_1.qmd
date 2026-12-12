@@ -1,0 +1,35 @@
+---
+title: "Reh"
+subtitle: "Capreolus capreolus"
+description: "Capreolus capreolus"
+date: "2026-07-25"
+image: ../img/Capreolus_capreolus_1a.jpg
+lightbox: true
+categories:
+  - Mammal
+---
+
+::: {.grid}
+::: {.g-col-8}
+![Capreolus capreolus](../img/Capreolus_capreolus_1a.jpg)
+
+![Capreolus capreolus](../img/Capreolus_capreolus_1b.jpg)
+:::
+
+::: {.g-col-4}
+```{r}
+#| echo: false
+#| fig-height: 3.5
+source("functions.R")
+create_map(56.0606698716, 13.8179733977)
+```
+
+<div class="page-links">
+  <a class="about-link"
+     href="https://www.inaturalist.org/observations/384808100">
+    <i class="bi bi-inaturalist" aria-hidden="true"></i>
+    <span>iNaturalist</span>
+  </a>
+</div>  
+:::
+:::
