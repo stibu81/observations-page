@@ -10,10 +10,12 @@ website:
   page-footer: "Made with ❤️ and Quarto"
   navbar:
     right:
-      - text: Home
-        href: index.qmd
       - text: Observations
         href: observations/index.qmd
+      - icon: github
+        href: https://github.com/stibu81/observations-page
+      - icon: inaturalist
+        href: https://www.inaturalist.org/observations?place_id=any&user_id=stibu&verifiable=any
       
 format:
   html:
