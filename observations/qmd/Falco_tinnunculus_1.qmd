@@ -1,0 +1,35 @@
+---
+title: "Turmfalke"
+subtitle: "Falco tinnunculus"
+description: "Falco tinnunculus"
+date: "2026-12-18"
+image: ../img/Falco_tinnunculus_1a.jpg
+lightbox: true
+categories:
+  - Bird
+---
+
+::: {.grid}
+::: {.g-col-8}
+![Falco tinnunculus](../img/Falco_tinnunculus_1a.jpg)
+
+![Falco tinnunculus](../img/Falco_tinnunculus_1b.jpg)
+:::
+
+::: {.g-col-4}
+```{r}
+#| echo: false
+#| fig-height: 3.5
+source("functions.R")
+create_map(46.8982976163, 7.4026521295)
+```
+
+<div class="page-links">
+  <a class="about-link"
+     href="https://www.inaturalist.org/observations/420757644">
+    <i class="bi bi-inaturalist" aria-hidden="true"></i>
+    <span>iNaturalist</span>
+  </a>
+</div>  
+:::
+:::
