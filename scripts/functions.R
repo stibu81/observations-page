@@ -116,7 +116,7 @@ get_observation_data <- function(obs_id) {
 
 
 write_new_qmd_file <- function(obs_data, categories) {
-  if (categories == "" || length(categories) == 0) {
+  if (identical(categories, "") || length(categories) == 0) {
     cli_abort("Please specify al least one category")
   }
 
