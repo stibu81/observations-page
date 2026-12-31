@@ -2,6 +2,11 @@
   {
     "listing": "/observations/index.html",
     "items": [
+      "/observations/qmd/Milvus_milvus_1.html",
+      "/observations/qmd/Chlorochroa_pinicola_1.html",
+      "/observations/qmd/Orchesella_1.html",
+      "/observations/qmd/Trachelipus_ratzeburgii_1.html",
+      "/observations/qmd/Oulema_obscura_1.html",
       "/observations/qmd/Pogonognathellus_longicornis_1.html",
       "/observations/qmd/Biorhiza_pallida_1.html",
       "/observations/qmd/Falco_tinnunculus_1.html",
@@ -43,6 +48,8 @@
       "/observations/qmd/Carpocoris_purpureipennis_1.html",
       "/observations/qmd/Stomorhina_lunata_1.html",
       "/observations/qmd/Nezara_viridula_1.html",
+      "/observations/qmd/Eupeodes_corollae_1.html",
+      "/observations/qmd/Chorthippus_1.html",
       "/observations/qmd/Isodontia_mexicana_1.html",
       "/observations/qmd/Marpissa_muscosa_1.html",
       "/observations/qmd/Sympetrum_striolatum_1.html",
