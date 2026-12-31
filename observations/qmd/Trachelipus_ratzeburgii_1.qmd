@@ -1,0 +1,35 @@
+---
+title: "Trachelipus ratzeburgii"
+subtitle: "Trachelipus ratzeburgii"
+description: "Trachelipus ratzeburgii"
+date: "2026-12-29"
+image: ../img/Trachelipus_ratzeburgii_1a.jpg
+lightbox: true
+categories:
+  - Crustacean
+---
+
+::: {.grid}
+::: {.g-col-8}
+![Trachelipus ratzeburgii](../img/Trachelipus_ratzeburgii_1a.jpg)
+
+![Trachelipus ratzeburgii](../img/Trachelipus_ratzeburgii_1b.jpg)
+:::
+
+::: {.g-col-4}
+```{r}
+#| echo: false
+#| fig-height: 3.5
+source("functions.R")
+create_map(46.8952680094, 7.4130051211)
+```
+
+<div class="page-links">
+  <a class="about-link"
+     href="https://www.inaturalist.org/observations/422478837">
+    <i class="bi bi-inaturalist" aria-hidden="true"></i>
+    <span>iNaturalist</span>
+  </a>
+</div>  
+:::
+:::

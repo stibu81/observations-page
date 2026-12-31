@@ -1,0 +1,33 @@
+---
+title: "Rotmilan"
+subtitle: "Milvus milvus"
+description: "Milvus milvus"
+date: "2026-12-31"
+image: ../img/Milvus_milvus_1a.jpg
+lightbox: true
+categories:
+  - Bird
+---
+
+::: {.grid}
+::: {.g-col-8}
+![Milvus milvus](../img/Milvus_milvus_1a.jpg)
+:::
+
+::: {.g-col-4}
+```{r}
+#| echo: false
+#| fig-height: 3.5
+source("functions.R")
+create_map(46.8970756222, 7.4013415352)
+```
+
+<div class="page-links">
+  <a class="about-link"
+     href="https://www.inaturalist.org/observations/422792082">
+    <i class="bi bi-inaturalist" aria-hidden="true"></i>
+    <span>iNaturalist</span>
+  </a>
+</div>  
+:::
+:::
